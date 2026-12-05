@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooamoon.wooahouse.com"
 SITE = "우아달"
 ICON = "🌕"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "8e9b0c73d0b5fd04db94536f77f75f99da76b079"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("오늘의 달", "/"), ("지역별", "/region/"), ("보름달", "/fullmoon/"), ("날짜별", "/date/"), ("이용 안내", "/guide/")]
